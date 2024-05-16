@@ -1,12 +1,12 @@
 <div align="center">
 [Logo/Cover Image]
 
-### _**💃✨ Team Princess Maker's History ✨🧚**_
+_**💃✨ Team Princess Maker's History ✨🧚**_
 
 </div>
 
 
-## Rules
+## 👌Rules
 - 브랜치 전략
 - 커밋 컨벤션
 - 코딩 컨벤션
