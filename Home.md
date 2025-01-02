@@ -2,7 +2,7 @@
 <img src="https://github.com/user-attachments/assets/fafaad4c-00c9-47f6-8aa0-4cfaec967362" width=900>
 
 
-_**💫📇 Team WSS-iOS 📓💫**_
+_**💫📇 Team 아요소소 📓💫**_
 
 </div>
 
