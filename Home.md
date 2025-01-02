@@ -1,7 +1,8 @@
 <div align="center">
-[Logo/Cover Image]
+<img src="https://github.com/user-attachments/assets/fafaad4c-00c9-47f6-8aa0-4cfaec967362" width=900>
 
-_**💃✨ Team Princess Maker's History ✨🧚**_
+
+_**💫📇 Team WSS-iOS 📓💫**_
 
 </div>
 
@@ -11,17 +12,3 @@ _**💃✨ Team Princess Maker's History ✨🧚**_
 - 커밋 컨벤션
 - 코딩 컨벤션
 - 폴더링
-
-## 📚 데일리 스크럼 & 회고
-> 회고는 매일 밤 자기전에 작성, 데일리 스크럼은 세션 시작시간에 진행합니다.
-
-
-|Date|Link|Date|Link|
-|:----:|:----:|:----:|:----:|
-|240513|❌    |240520|-    |
-|240514|❌    |240521|-    |
-|240515|❌    |240522|-    |
-|240516|-     |240523|-     |
-|240517|-     |240524|-     |
-|240518|-     |240525|-     |
-|240519|-     |240526|-     |
