@@ -1,4 +1,3 @@
-# WSS Swift Style Guide
 > StyleShare 프로젝트 Convention을 기본으로 하되, 구성원들의 합의 하에 필요한 부분들을 수정하였다. <br>
 ## 코드 레이아웃
 <details>
