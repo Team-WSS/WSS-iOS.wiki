@@ -9,7 +9,7 @@ _**💫📇 Team 아요소소 📓💫**_
 
 ## 👌 Rules
 - [WSS Swift Style Guide](https://github.com/Team-WSS/WSS-iOS/wiki/WSS-Swift-Style-Guide)
-- [WSS File&Folder Structure]()
+- [WSS Project Structure](https://github.com/Team-WSS/WSS-iOS/wiki/WSS-Project-Structure)
 - 브랜치 전략
 - 커밋 컨벤션
 
