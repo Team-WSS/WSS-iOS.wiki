@@ -8,7 +8,7 @@ _**💫📇 Team 아요소소 📓💫**_
 
 
 ## 👌 Rules
-- [☝️ 코딩 컨벤션](https://github.com/Team-WSS/WSS-iOS/wiki/WSS-Swift-Style-Guide)
+- [☝️ 코딩 컨벤션](https://github.com/Team-WSS/WSS-iOS/wiki/☝%EF%B8%8F-코딩-컨벤션)
 - [🗂 프로젝트 구조](https://github.com/Team-WSS/WSS-iOS/wiki/WSS-Project-Structure)
 - [📝 네이밍 컨벤션](https://github.com/Team-WSS/WSS-iOS/wiki/📝-네이밍-컨벤션)
 - 브랜치 전략
